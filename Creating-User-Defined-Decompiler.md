@@ -1,4 +1,5 @@
-This page will tell you how to create a user-defined decompiler and use it to decompile Minecraft.
+This page will tell you how to create a user-defined decompiler and use it to decompile Minecraft.  
+User-Defined decompilers are decompilers configured by a config file.
     
 # Steps
 ### First: Open the directory where the MinecraftDecompiler jar is in and create a folder named "decompiler" in it.
