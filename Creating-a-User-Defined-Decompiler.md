@@ -4,7 +4,7 @@ The User-Defined decompiler is a decompiler configured by a config file.
 # Steps
 ### First: Open the directory where the MinecraftDecompiler jar is in and create a folder named "decompiler" in it.
 ### Second: Open the "decompiler" folder and create a config file named "decompiler.properties". Then, configure your user-defined decompiler(Example config [here](https://github.com/MaxPixelStudios/MinecraftDecompiler/blob/master/decompiler/decompiler.properties))
-### Third: Run MinecraftDecompiler with required args and "-d USER_DEFINED" arg
+### Third: Run MinecraftDecompiler with required args and "-d user-defined" arg
 
 ***
 
